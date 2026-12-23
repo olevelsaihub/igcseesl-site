@@ -1,0 +1,5 @@
+---
+deployment:
+  tasks:
+    - /bin/find /home/appsolevels/public_html/igcseesl -path /home/appsolevels/public_html/igcseesl/.git -prune -o -type d -exec /bin/chmod 755 {} +
+    - /bin/find /home/appsolevels/public_html/igcseesl -path /home/appsolevels/public_html/igcseesl/.git -prune -o -type f -exec /bin/chmod 644 {} +
