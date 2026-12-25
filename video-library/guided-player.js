@@ -486,7 +486,7 @@ if (typeof document !== 'undefined') {
   window.olvLoadVideoQuiz = function loadVideoQuiz(typeId, language, steps) {
     if (!typeId || !playerSrc) return Promise.resolve(null);
     const ready = window.olvVideoQuiz ? Promise.resolve() : new Promise((resolve, reject) => {
-      const script = document.createElement('script'); script.src = new URL('video-questions.js?v=b109ede230', playerSrc).href;
+      const script = document.createElement('script'); script.src = new URL('video-questions.js?v=3d76785564', playerSrc).href;
       script.onload = resolve; script.onerror = reject; document.head.append(script);
     });
     return ready.then(() => window.olvVideoQuiz.load(typeId, language, steps)).catch(() => null);

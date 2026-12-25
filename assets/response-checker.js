@@ -1,5 +1,5 @@
-import { CHECKER_VERSION, cleanAnswer, evaluateChoice, currentAttempt, mergeAttempt } from './response-checker-core.mjs?v=b109ede230';
-import { checkWrittenAnswer } from './written-response-core.mjs?v=b109ede230';
+import { CHECKER_VERSION, cleanAnswer, evaluateChoice, currentAttempt, mergeAttempt } from './response-checker-core.mjs?v=3d76785564';
+import { checkWrittenAnswer } from './written-response-core.mjs?v=3d76785564';
 
 const storageKey = 'igcseesl-practice-results-v1';
 const markingApi = '/igcseesl/';
